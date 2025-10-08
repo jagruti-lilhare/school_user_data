@@ -1,0 +1,32 @@
+[
+  {
+    "userName": "John Doe",
+    "userType": "admin",
+    "password": "YWRtaW4xMjM=",  
+    "email": "admin@school.com",
+    "language": "English",
+    "address": "New York, USA",
+    "standard": "-",
+    "subjects": []
+  },
+  {
+    "userName": "Amit Sharma",
+    "userType": "student",
+    "password": "c3R1ZGVudDEyMw==",  
+    "email": "amit@student.com",
+    "language": "English",
+    "address": "Delhi, India",
+    "standard": "9th",
+    "subjects": ["Maths", "Science", "History"]
+  },
+  {
+    "userName": "Sara Müller",
+    "userType": "student",
+    "password": "c2FyYTEyMw==",
+    "email": "sara@student.com",
+    "language": "German",
+    "address": "Berlin, Germany",
+    "standard": "10th",
+    "subjects": ["Maths", "History"]
+  }
+]
